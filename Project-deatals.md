@@ -9,7 +9,7 @@ inputs:
     	"email": "ysr@gmail.com",
         "password": "giri@123"
     }
- }
+ }  
 
 2.http://localhost:5000/protected(POST)
 headers:
