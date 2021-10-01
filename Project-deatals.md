@@ -2,6 +2,8 @@ Start project: npm run dev
 
 installations:
 npm i express jsonwebtoken nodemon cors
+
+
 1.http://localhost:5000/login(POST)
 inputs:
  {  
@@ -11,10 +13,16 @@ inputs:
     }
  }  
 
+
+
+
 2.http://localhost:5000/protected(POST)
 headers:
 Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE2MzMwODk3NjIsImV4cCI6MTYzMzA4OTc4Mn0.8cPwg_MNM8KcQgriMhDFxtu-SbL1h1lGupRCsxP79Q0
 inputs:
+
+
+
 
 3. http://localhost:5000/refresh(POST)
 inputs:
